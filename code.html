@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07151d">
+  <meta name="description" content="Inspect and download the synthetic-only hierarchical AC-OPF learning script. The browser displays Python as text and does not execute it.">
+  <title>Simulation source · Hierarchical AC-OPF Research Atlas</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body class="code-page">
+  <a class="skip-link" href="#codeMain">Skip to source</a>
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="Back to article microsite">
+      <img src="./assets/mark.svg" alt="" width="34" height="34">
+      <span class="brand-text"><strong>HIERARCHICAL</strong><span>OPF / RESEARCH ATLAS</span></span>
+    </a>
+    <nav class="primary-nav" aria-label="Main navigation"><a href="./index.html#framework">Framework</a><a href="./index.html#models">Model explorer</a><a href="./index.html#evidence">Evidence & scope</a></nav>
+    <a class="header-code" href="./index.html"><span>Back to article</span><span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="code-page-main" id="codeMain">
+    <p class="code-crumb"><a href="./index.html">RESEARCH ATLAS</a> / SOURCE FILE / HIERARCHICAL OPF</p>
+    <div class="code-title-row"><div><p class="eyebrow eyebrow-light">ATTACHED SIMULATION SCRIPT</p><h1>Inspect the <em>implementation.</em></h1><p>The Python source is fetched and rendered as plain text. GitHub Pages serves the file; it does not run the simulation or install Python dependencies.</p></div><div class="code-title-actions"><a class="button button-bright" href="./code.py" download="hierarchical_opf_synthetic_rewritten.py">Download .py <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="./index.html">Return to article <span aria-hidden="true">↗</span></a></div></div>
+    <div class="code-caveat"><strong>SYNTHETIC-ONLY — NOT OPF-SOLVER TRAINING DATA.</strong> The script header says no OPF solver is used for labels. It produces analytical synthetic targets; its defaults are case14, 2,000 samples and two areas, with post-projection AC power flow disabled. This script alone does not validate the article abstract’s reported large-network experiments.</div>
+    <div class="code-toolbar"><span>hierarchical_opf_synthetic_rewritten.py</span><button type="button" id="copyCode">Copy source</button></div>
+    <div class="code-scroll" tabindex="0" aria-label="Scrollable Python source"><pre><code id="sourceCode" aria-live="polite"></code></pre></div>
+    <p class="code-status" id="codeStatus" role="status">Loading source text…</p>
+  </main>
+  <footer class="code-page-footer"><a href="./index.html">← Return to article microsite</a><span>Python is displayed as text only; no code executes here.</span></footer>
+</body>
+</html>
