@@ -1,8 +1,5 @@
 # =====================================================================
-# hierarchical_opf_synthetic.py  —  synthetic-only learning version
-# Run:  python hierarchical_opf_synthetic.py
-# Requires: pip install pandapower torch scikit-learn networkx numpy pandas
-# NOTE: No OPF solver is used. Labels are analytical synthetic targets.
+# Base of Code
 # =====================================================================
 
 # =====================================================================
